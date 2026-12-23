@@ -17,6 +17,21 @@ No entanto como está longe o mar e como é dura a terra sob mim..."</i><br>
 
 <img src="https://64.media.tumblr.com/f253a5cfca46784bcbe53048c833b4d5/a59bc8ddf2ecf3d4-43/s540x810/197e0bc549e99bec883a01bd81e8e7a6f1016760.gifv" height="38" alt=""/>
 
+### ⛧ [coven](https://github.com/carlosliszt/coven)
+
+**Orquestrador de servidores de jogos sob demanda.**<br>
+<sub>🔓 Código aberto (MIT) • Java 17, Spring Boot, Docker, Bukkit, BungeeCord</sub>
+
+<div align="center">
+  <a href="https://github.com/carlosliszt/coven"><img src="https://raw.githubusercontent.com/carlosliszt/coven/main/docs/dashboard.gif" width="85%" alt="Painel do coven: servidores sobem com a chegada dos jogadores, um cai e é substituído, e os vazios são removidos"/></a>
+</div>
+
+- **Escala automática:** sobe servidores quando faltam vagas e remove os que ficam vazios.
+- **Recuperação de falhas:** substitui servidores que caem ou travam, com espera crescente entre falhas seguidas.
+- **Sem banco de dados:** o estado fica no Docker, e o orquestrador reencontra os contêineres ao reiniciar.
+- **Minecraft:** plugins para Bukkit e BungeeCord levam o jogador até um servidor com vaga.
+- **Testes:** o CI sobe servidores reais em contêineres, derruba e confere a reposição.
+
 ### ⛧ [fx-engine](https://github.com/carlosliszt/fx-engine)
 
 **Biblioteca de efeitos visuais para plugins Bukkit/Spigot, da 1.8.8 à 26.4.**<br>
