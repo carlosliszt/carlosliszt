@@ -32,6 +32,21 @@ No entanto como está longe o mar e como é dura a terra sob mim..."</i><br>
 - **Minecraft:** plugins para Bukkit e BungeeCord levam o jogador até um servidor com vaga.
 - **Testes:** o CI sobe servidores reais em contêineres, derruba e confere a reposição.
 
+### ⛧ [raven](https://github.com/carlosliszt/raven)
+
+**Serviço de entrega de webhooks que não perde mensagens.**<br>
+<sub>🔓 Código aberto (MIT) • Java 17, Spring Boot, PostgreSQL, Docker, Prometheus, Grafana</sub>
+
+<div align="center">
+  <a href="https://github.com/carlosliszt/raven"><img src="https://raw.githubusercontent.com/carlosliszt/raven/main/docs/dashboard.gif" width="85%" alt="Painel do raven: um destino sai do ar, as mensagens dele esperam e chegam todas quando ele volta"/></a>
+</div>
+
+- **Fila no PostgreSQL:** se o serviço cai no meio das entregas, outra instância continua de onde parou.
+- **Novas tentativas:** a espera cresce a cada falha, e um destino fora do ar não atrasa os outros.
+- **Segurança:** entregas assinadas no formato Standard Webhooks e bloqueio de endereços internos.
+- **Arquitetura hexagonal:** as regras não dependem de Spring, HTTP ou SQL, e um teste garante essa separação.
+- **Testes:** PostgreSQL real, processo morto no meio das entregas e oito workers disputando a mesma fila.
+
 ### ⛧ [fx-engine](https://github.com/carlosliszt/fx-engine)
 
 **Biblioteca de efeitos visuais para plugins Bukkit/Spigot, da 1.8.8 à 26.4.**<br>
