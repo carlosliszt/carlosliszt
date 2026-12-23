@@ -35,7 +35,7 @@ No entanto como está longe o mar e como é dura a terra sob mim..."</i><br>
 
 ### ⛧ SpringMC
 
-**Rede de servidores de Minecraft com infraestrutura e minigames próprios. Desde 2024, sou o único responsável ativo pelo projeto.**<br>
+**Rede de servidores com infraestrutura e minigames próprios.**<br>
 <sub>🔒 Código privado • Java 17, BungeeCord, Spigot, Redis, MySQL, Laravel</sub>
 
 - **Arquitetura distribuída:** proxy, login, lobbies e jogos rodam em processos separados e se comunicam por Redis pub/sub, com os dados persistidos no MySQL.
