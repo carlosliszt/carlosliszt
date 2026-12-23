@@ -17,20 +17,35 @@ No entanto como está longe o mar e como é dura a terra sob mim..."</i><br>
 
 <img src="https://64.media.tumblr.com/f253a5cfca46784bcbe53048c833b4d5/a59bc8ddf2ecf3d4-43/s540x810/197e0bc549e99bec883a01bd81e8e7a6f1016760.gifv" height="38" alt=""/>
 
+### ⛧ [fx-engine](https://github.com/carlosliszt/fx-engine)
+
+**Biblioteca de efeitos visuais para plugins Bukkit/Spigot, da 1.8.8 à 26.4.**<br>
+<sub>🔓 Código aberto (MIT) • Java, Spigot, Gradle, JUnit</sub>
+
+<div align="center">
+  <a href="https://github.com/carlosliszt/fx-engine"><img src="https://raw.githubusercontent.com/carlosliszt/fx-engine/main/docs/meteor.gif" width="32%" alt="Meteoro caindo e queimando o chão"/></a>
+  <a href="https://github.com/carlosliszt/fx-engine"><img src="https://raw.githubusercontent.com/carlosliszt/fx-engine/main/docs/helix.gif" width="32%" alt="Duas hélices de partículas"/></a>
+  <a href="https://github.com/carlosliszt/fx-engine"><img src="https://raw.githubusercontent.com/carlosliszt/fx-engine/main/docs/relics.gif" width="32%" alt="Itens orbitando um texto"/></a>
+</div>
+
+- **Linha do tempo:** o efeito é descrito em fases, e a engine toca, pausa, acelera e limpa tudo no final.
+- **Várias versões:** o mesmo código usa pacotes na 1.8.8 e a API do Bukkit da 1.9 em diante.
+- **Desempenho:** limites de partículas, entidades e blocos por efeito.
+- **Testes:** os efeitos rodam em JUnit, sem abrir um servidor, e a compatibilidade é conferida contra 19 versões da API.
+
 ### ⛧ SpringMC
 
-**Rede de servidores de Minecraft com infraestrutura e minigames próprios, desenvolvida em equipe.**<br>
+**Rede de servidores de Minecraft com infraestrutura e minigames próprios. Desde 2024, sou o único responsável ativo pelo projeto.**<br>
 <sub>🔒 Código privado • Java 17, BungeeCord, Spigot, Redis, MySQL, Laravel</sub>
 
 - **Arquitetura distribuída:** proxy, login, lobbies e jogos rodam em processos separados e se comunicam por Redis pub/sub, com os dados persistidos no MySQL.
 - **Servidores sob demanda:** quando as salas enchem, o proxy sobe novas instâncias a partir de templates e encaminha os jogadores.
 - **Minigames:** Bed Wars, SkyWars casual e ranqueado, The Bridge, Duels, PvP, TNT Tag e Hunger Games, sobre uma base comum de salas e partidas.
 - **Replays e torneios:** gravação e reprodução de partidas, e torneios com fases, ligas e premiação.
-- **Motor de efeitos:** animações com linha do tempo, partículas e entidades visíveis só no cliente, ajustáveis com o servidor ligado e testadas sem servidor.
 - **Operação:** reinício diário coordenado e atualização automática dos plugins de suporte.
 - **Site e painel:** aplicação Laravel com leaderboards, perfis de jogadores e gestão de punições e clãs.
 
-### ⛧ Projetos públicos
+### ⛧ Outros projetos públicos
 
 | Projeto | O que é | Stack |
 |---|---|---|
