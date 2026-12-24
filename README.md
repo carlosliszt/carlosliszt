@@ -47,6 +47,21 @@ No entanto como está longe o mar e como é dura a terra sob mim..."</i><br>
 - **Arquitetura hexagonal:** as regras não dependem de Spring, HTTP ou SQL, e um teste garante essa separação.
 - **Testes:** PostgreSQL real, processo morto no meio das entregas e oito workers disputando a mesma fila.
 
+### ⛧ [seance](https://github.com/carlosliszt/seance)
+
+**Biblioteca que testa plugins Bukkit num servidor real, com jogadores simulados, da 1.8 à 26.4.**<br>
+<sub>🔓 Código aberto (MIT) • Java 17, JUnit 5, protocolo do Minecraft, Gradle</sub>
+
+<div align="center">
+  <a href="https://github.com/carlosliszt/seance"><img src="https://raw.githubusercontent.com/carlosliszt/seance/main/docs/demo.gif" width="85%" alt="Um teste roda à esquerda enquanto o jogador dele, Bob, faz cada passo no jogo à direita"/></a>
+</div>
+
+- **Servidor de verdade:** cada classe de teste sobe um Paper e conecta jogadores a ele pela rede.
+- **Várias versões:** o protocolo é implementado do zero, e o mesmo teste roda em qualquer versão.
+- **Sem esperas fixas:** cada verificação aguarda a resposta do servidor e segue assim que ela chega.
+- **No mundo e nos menus:** os jogadores andam, lutam, constroem, usam menus e escrevem em livros e placas.
+- **Testes:** o CI roda a mesma suíte em seis versões do Paper.
+
 ### ⛧ [fx-engine](https://github.com/carlosliszt/fx-engine)
 
 **Biblioteca de efeitos visuais para plugins Bukkit/Spigot, da 1.8.8 à 26.4.**<br>
@@ -72,6 +87,7 @@ No entanto como está longe o mar e como é dura a terra sob mim..."</i><br>
 - **Servidores sob demanda:** quando as salas enchem, o proxy sobe novas instâncias a partir de templates e encaminha os jogadores.
 - **Minigames:** Bed Wars, SkyWars casual e ranqueado, The Bridge, Duels, PvP, TNT Tag e Hunger Games, sobre uma base comum de salas e partidas.
 - **Replays e torneios:** gravação e reprodução de partidas, e torneios com fases, ligas e premiação.
+- **Testes em servidor real:** lobby e Bed Wars são testados com jogadores simulados pela seance.
 - **Operação:** reinício diário coordenado e atualização automática dos plugins de suporte.
 - **Site e painel:** aplicação Laravel com leaderboards, perfis de jogadores e gestão de punições e clãs.
 
@@ -79,11 +95,11 @@ No entanto como está longe o mar e como é dura a terra sob mim..."</i><br>
 
 | Projeto | O que é | Stack |
 |---|---|---|
+| [**Command Framework**](https://github.com/carlosliszt/command-framework) | Biblioteca de comandos para plugins Bukkit, BungeeCord e Velocity, com argumentos tipados, subcomandos e tab completion | Java |
 | [**PlantsIOT**](https://github.com/carlosliszt/PlantsIOT) | App Android que monitora uma planta em tempo real com dados de sensores | Kotlin, MQTT, Firebase |
 | [**Sping-Pong**](https://github.com/carlosliszt/spingpong_api) | Gestão de atletas, competições, jogos e ranking, com testes de integração | Node.js, Express, TypeScript, MySQL |
 | [**Rock Manager**](https://github.com/carlosliszt/rock-manager) | API e painel web para bandas e shows, com JWT e importação em CSV, JSON e XML. Também em [Spring Boot](https://github.com/carlosliszt/rock-manager-java) | PHP, MySQL |
 | [**Poets API**](https://github.com/carlosliszt/node-poets-api) | API de poetas, livros e poemas em camadas, feita em Node e também em [Flask](https://github.com/carlosliszt/flask-poets-api) | Node.js, Python, MySQL |
-| [**Command Framework**](https://github.com/carlosliszt/command-framework) | Biblioteca para criar comandos em plugins Bukkit | Java |
 
 ### ⛧ Tecnologias
 
